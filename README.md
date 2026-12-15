@@ -1,6 +1,6 @@
 ### Oi, eu sou o João Paulo 👋
 
-Dev front-end sênior, com mais de 15 anos de Vue, React, Angular e TypeScript. Também escrevo a API, cuido do banco e coloco no ar, então entrego a funcionalidade inteira.
+**Dev full-stack sênior · especialista front-end.** São 17 anos de front-end com React, Angular, Vue e TypeScript, e hoje faço o produto inteiro: API em Laravel ou Node, banco, integrações com Meta e Asaas, deploy e servidor.
 
 Atendo como **PJ, 100% remoto**. Página com tudo: **[joaopaulo.omniahub.com.br](https://joaopaulo.omniahub.com.br)**
 
@@ -18,7 +18,7 @@ Pequenos e completos, com testes, CI e as decisões técnicas explicadas no READ
 
 #### Em produção
 
-Crio e mantenho os sistemas da [OMNIAHUB](https://omniahub.com.br), com clientes de verdade, pagamento e integrações:
+Crio e mantenho os sistemas da [OMNIAHUB](https://omniahub.com.br) da interface ao servidor, com clientes de verdade, pagamento e integrações:
 
 - **[Konversa](https://konversa.app.br)**: atendimento no WhatsApp com agente de IA e CRM
 - **[Forja VTT](https://forjarpg.com.br)**: mesa virtual de RPG em tempo real, com transmissão ao vivo
@@ -29,8 +29,9 @@ Crio e mantenho os sistemas da [OMNIAHUB](https://omniahub.com.br), com clientes
 #### Tecnologias
 
 **Front-end:** Vue 3, React, Next.js, Angular, TypeScript, Pinia, GraphQL, Tailwind<br>
-**Back-end:** Laravel, Node.js, NestJS, Prisma, Postgres, MySQL, Socket.IO<br>
-**Entrega:** Git, CI, testes automáticos, Laravel Cloud, Cloudflare, Claude Code
+**Back-end:** Laravel, Node.js, NestJS, Prisma, Postgres, MySQL, APIs REST, filas e webhooks, Socket.IO<br>
+**Integrações:** API do WhatsApp (Meta), API do Instagram, Asaas (Pix, cartão e recorrência)<br>
+**Entrega:** Git, GitHub Actions, testes automáticos, Laravel Cloud, cPanel, Cloudflare, Claude Code
 
 #### Contato
 
